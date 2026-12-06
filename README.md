@@ -1,36 +1,70 @@
 
-# Custodia
+<p align="center">
+  <img src="./symbol.webp" width="180" alt="Custodia">
+</p>
 
-### Professional Laboratory & Inventory Management Software
+<h1 align="center">CUSTODIA</h1>
 
-Developed by Massimiliano Marasco
+<h3 align="center">
+  Professional Laboratory & Inventory Management Software
+</h3>
 
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D4)
-![Framework](https://img.shields.io/badge/Framework-.NET%208-512BD4)
-![Database](https://img.shields.io/badge/Database-SQLite-003B57)
-![License](https://img.shields.io/badge/License-Proprietary-orange)
+<p align="center">
+  Developed by Massimiliano Marasco
+</p>
 
-## Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-2.0_RC1-blue">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4">
+  <img src="https://img.shields.io/badge/Framework-.NET_8-512BD4">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57">
+  <img src="https://img.shields.io/badge/License-Proprietary-orange">
+</p>
 
-Custodia is a professional software solution designed to simplify
-the management of school laboratories, equipment, inventories
-and technical resources.
+<p align="center">
+  <a href="https://github.com/massimilianomarasco/Custodia/releases">
+    <img src="https://img.shields.io/badge/DOWNLOAD-CUSTODIA-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+  <a href="https://custodia.massimilianomarasco.it">
+    <img src="https://img.shields.io/badge/OFFICIAL-WEBSITE-183E50?style=for-the-badge">
+  </a>
+</p>
 
-Developed from real educational and operational needs, Custodia
-combines usability, data protection and centralized management
-in a single Windows application.
+---
+
+## About Custodia
+
+Custodia is a professional Windows application designed
+to simplify the management of school laboratories,
+inventories, equipment and technical resources.
+
+Developed from real educational and operational needs,
+Custodia combines simplicity, functionality and
+local-first data management.
+
+## Application Gallery
+
+<p align="center">
+  <img src="./media.png" width="95%" alt="Custodia application">
+</p>
+
+<p align="center">
+  <img src="./media%20%283%29.jfif" width="47%" alt="Custodia interface">
+  <img src="./media%20%282%29.jfif" width="47%" alt="Custodia features">
+</p>
 
 ## Key Features
 
-- Inventory and asset management
-- School laboratory management
-- Equipment loans and returns
-- Barcode integration
-- Fault reporting and maintenance
-- PDF reports and documentation
-- School year management
-- User management
-- Local-first architecture
+| Module | Functionality |
+|---|---|
+| Inventory | Equipment and asset management |
+| Classrooms | School laboratory and classroom management |
+| Movements | Equipment loans and returns |
+| Maintenance | Fault reporting and management |
+| Barcode | Equipment identification |
+| Reporting | PDF reports and documentation |
+| Users | User management |
+| School Year | Academic year management |
 
 ## Operating Modes
 
@@ -38,31 +72,31 @@ in a single Windows application.
 |---|---|
 | Standalone | Independent operation on a single computer |
 | Server | Centralized data management |
-| Client | Access to a shared Custodia server |
+| Client | Connection to a shared Custodia server |
+
+## Technology
+
+- C#
+- .NET 8
+- SQLite
+- Windows
+- Local-first architecture
 
 ## Download
 
-Official installation packages and software updates will be
-available in the Releases section of this repository.
+The current release candidate is available in the
+official GitHub Releases section.
 
-[View Releases](https://github.com/massimilianomarasco/Custodia/releases)
+[Download Custodia](https://github.com/massimilianomarasco/Custodia/releases)
 
-## Official Website
-
-https://custodia.massimilianomarasco.it
+**Note:** Release Candidate versions are intended for
+testing and evaluation before the final stable release.
 
 ## Support
 
-For technical assistance, bug reports and feature requests,
-please use the Issues section of this repository.
-
-## Developer
-
-**Massimiliano Marasco**
-
-Software Developer · Computer Engineering · IT Educator
-
-https://massimilianomarasco.it
+- [Report an issue](https://github.com/massimilianomarasco/Custodia/issues)
+- [Request a feature](https://github.com/massimilianomarasco/Custodia/issues/new)
+- [Official website](https://custodia.massimilianomarasco.it)
 
 ## License
 
@@ -73,5 +107,19 @@ documentation, updates and technical support.
 
 The source code is not publicly available.
 
-Copyright © 2026 Massimiliano Marasco.
-All rights reserved.
+---
+
+<p align="center">
+  <strong>Designed and developed in Italy</strong>
+</p>
+
+<p align="center">
+  Copyright © 2026 Massimiliano Marasco<br>
+  All rights reserved.
+</p>
+
+<p align="center">
+  <a href="https://massimilianomarasco.it">
+    www.massimilianomarasco.it
+  </a>
+</p>
